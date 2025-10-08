@@ -1,0 +1,13 @@
+﻿Installing assembly 'E:\GitWorkspace\WindowsService\windowsService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = E:\GitWorkspace\WindowsService\windowsService.exe
+   logfile = E:\GitWorkspace\WindowsService\windowsService.InstallLog
+Installing service PowerShellServiceWrapper...
+Service PowerShellServiceWrapper has been successfully installed.
+Creating EventLog source PowerShellServiceWrapper in log Application...
+Committing assembly 'E:\GitWorkspace\WindowsService\windowsService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = E:\GitWorkspace\WindowsService\windowsService.exe
+   logfile = E:\GitWorkspace\WindowsService\windowsService.InstallLog
